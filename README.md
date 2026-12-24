@@ -19,6 +19,9 @@
 
 > 当前项目是 Kotlin 原生重写版本，处于早期开发阶段。核心聊天、附件选择、
 > 图片预览和本地消息存储已经接入，更多设置与生产级错误处理仍在完善。
+>
+> 本项目由社区个人独立开发，与深度求索及 DeepSeek 官方没有关联，仅供个人学习和自用。
+> 使用时请遵循[DeepSeek 开放平台服务协议](https://cdn.deepseek.com/policies/zh-CN/deepseek-open-platform-terms-of-service.html)。
 
 ## 项目简介
 

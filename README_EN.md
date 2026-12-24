@@ -21,6 +21,11 @@ original-image preview.
 > This Kotlin rewrite is in early development. Core chat, attachment selection,
 > image preview, and local message storage are available. More settings and production
 > hardening are still being improved.
+>
+> This is an independently developed community project and is not affiliated with
+> DeepSeek or DeepSeek's official organization. It is intended for personal learning
+> and use. Please comply with the
+> [DeepSeek Open Platform Terms of Service](https://cdn.deepseek.com/policies/zh-CN/deepseek-open-platform-terms-of-service.html).
 
 ## Overview
 
